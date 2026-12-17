@@ -1,0 +1,204 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f6fb;
+  font-family: Arial, sans-serif;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #172554, #2563eb);
+}
+
+.auth-card {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 440px;
+}
+
+.logo {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: #172554;
+  padding: 25px 18px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  flex-shrink: 0;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+}
+
+.user-info small {
+  display: block;
+  color: #cbd5e1;
+  text-transform: capitalize;
+}
+
+.avatar {
+  width: 43px;
+  height: 43px;
+  background: #3b82f6;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 20px;
+}
+
+.sidebar .nav-link {
+  color: #cbd5e1;
+  text-align: left;
+  padding: 13px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  color: white;
+  background: #2563eb;
+}
+
+.main-content {
+  flex: 1;
+  padding: 30px;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.welcome-banner {
+  padding: 30px;
+  border-radius: 15px;
+  color: white;
+  background: linear-gradient(120deg, #2563eb, #6366f1);
+}
+
+.welcome-banner p {
+  margin-bottom: 0;
+}
+
+.stat-card {
+  background: white;
+  padding: 22px;
+  border-radius: 13px;
+  height: 100%;
+  box-shadow: 0 3px 12px #00000008;
+}
+
+.stat-card p {
+  color: #64748b;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.stat-icon {
+  font-size: 25px;
+  padding: 12px;
+  display: inline-block;
+  border-radius: 10px;
+}
+
+.content-card {
+  background: white;
+  padding: 25px;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px #00000008;
+}
+
+.form-card {
+  max-width: 650px;
+}
+
+.search-box {
+  max-width: 350px;
+}
+
+.book-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 20px;
+  border-radius: 12px;
+  height: 100%;
+  transition: 0.2s;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px #00000012;
+}
+
+.book-cover {
+  background: #eff6ff;
+  height: 120px;
+  display: grid;
+  place-items: center;
+  font-size: 55px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .sidebar .nav {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+  }
+
+  .sidebar .nav-link {
+    font-size: 12px;
+  }
+
+  .main-content {
+    padding: 15px;
+  }
+
+  .auth-card {
+    padding: 25px;
+  }
+
+  .topbar {
+    gap: 10px;
+  }
+}
+
